@@ -65,7 +65,7 @@ public class DOMParser {
         try {
             // === ARCHIVO XML POR DEFECTO ===
             // Se asume que el XML está en el mismo paquete (src/actividad3_1)
-            String nombreXML = "clientes.xml"; // Tu XML
+            String nombreXML = "clientes2.xml"; // Tu XML
 
             // Ruta base del paquete (funciona en IntelliJ)
             String rutaBase = System.getProperty("user.dir") + "/src/actividad3_1/";
